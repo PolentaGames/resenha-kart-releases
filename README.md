@@ -1,6 +1,6 @@
 # Resenha Kart: downloads
 
-Aqui ficam só as versões prontas do jogo para Windows. Nada de código.
+versão de testes.
 
 ## Como instalar
 
