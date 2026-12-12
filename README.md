@@ -1,4 +1,5 @@
-# Resenha Kart: downloads
+<img width="1920" height="1080" alt="telacarregamento" src="https://github.com/user-attachments/assets/6ef00454-707a-4d1a-901e-f9cd2125bb3d" />
+# Resenha Kart (beta test): downloads
 
 versão de testes.
 
